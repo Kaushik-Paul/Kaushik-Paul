@@ -135,6 +135,7 @@
   🧩 <b>AI Products</b><br />
   <a href="https://github.com/Kaushik-Paul/Healthcare-Saas" title="AI-powered healthcare SaaS that helps clinicians transform consultation notes"><b>Healthcare SaaS</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/Kaushik-Paul/Manga-Translator-OCR" title="Manga translator using AI and OCR"><b>Manga Translator OCR</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Kaushik-Paul/Manga-Colorization" title="Colorizes grayscale manga chapters with a diffusion model, keeping character colors consistent across pages"><b>Manga Colorization</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/Kaushik-Paul/janitorai-voice-studio" title="Brings the power of TTS to JanitorAI"><b>JanitorAI Voice Studio</b></a>
 </p>
 
